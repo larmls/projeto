@@ -1,0 +1,4 @@
+phpmyadmin
+   -criar mais dois administradores
+      1*  funcao: estoquista
+      2*  funcao: vendedor
